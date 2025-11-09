@@ -1,0 +1,431 @@
+/* Base Styles & Typography */
+:root {
+    --primary-color: #0077b6; /* Professional Blue */
+    --secondary-color: #00b4d8;
+    --text-color: #333;
+    --light-bg: #f8f9fa;
+    --white: #ffffff;
+    --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: var(--white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h2, h3, h4 {
+    color: var(--primary-color);
+    margin-bottom: 0.5em;
+}
+
+.section-padding {
+    padding: 40px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2em;
+    border-bottom: 2px solid var(--secondary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* Header & Navigation */
+header {
+    background-color: var(--white);
+    box-shadow: var(--shadow);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8em;
+    color: var(--primary-color);
+}
+
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--light-bg);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.sub-headline {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #6a0dad; /* Bold action color */
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+    border: 2px solid #6a0dad;
+}
+
+.cta-button:hover {
+    background-color: #4b0082;
+    transform: translateY(-2px);
+}
+
+.primary-cta {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    font-size: 1.1em;
+}
+
+.primary-cta:hover {
+    background-color: #005f92;
+}
+
+/* Overview Section */
+#overview {
+    background-color: var(--white);
+}
+
+.two-column-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding-top: 20px;
+}
+
+#overview ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#overview li {
+    padding: 5px 0;
+}
+
+/* Features Section */
+#features {
+    background-color: var(--light-bg);
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.feature-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card i {
+    font-size: 2em;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* --- UPDATED PRICING SECTION START --- */
+.pricing-section {
+    background-color: var(--white);
+    text-align: center;
+}
+
+.price-cards-container {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr); /* Default to 3 equal columns */
+    gap: 30px;
+    margin: 40px auto; 
+    max-width: 1000px; /* Limits the max width of the cards row */
+}
+
+.price-card {
+    background-color: var(--light-bg);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    position: relative;
+    border: 1px solid #ddd;
+    width: 100%; /* Takes up full grid column width */
+}
+
+.price-card.recommended {
+    border: 3px solid var(--primary-color);
+    background-color: #e0f7fa;
+    transform: scale(1.05);
+}
+
+.price-card .tag {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 5px 15px;
+    border-radius: 0 8px 0 8px;
+    font-weight: bold;
+}
+
+.price-card h4 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.price-value {
+    font-size: 3em;
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.price-value sup {
+    font-size: 0.5em;
+    top: -0.5em;
+}
+
+.price-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.price-card li {
+    margin-bottom: 10px;
+}
+
+.price-card li i {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+.limited-offer {
+    color: #cc0000;
+    font-size: 1.1em;
+    margin-top: 20px;
+}
+/* --- UPDATED PRICING SECTION END --- */
+
+/* FAQs Section */
+#faqs {
+    background-color: var(--light-bg);
+}
+
+.faq-item {
+    background-color: var(--white);
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border-left: 5px solid var(--secondary-color);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.faq-item h4 {
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+
+footer a {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+/* --- UPDATED RESPONSIVENESS START --- */
+@media (max-width: 992px) {
+    /* At tablet width, stack the 3 pricing cards into 2 columns */
+    .price-cards-container {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 700px; 
+    }
+    
+    /* Remove the scale up on the recommended card when space is tight */
+    .price-card.recommended {
+        transform: none; 
+    }
+}
+
+@media (max-width: 768px) {
+    .two-column-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 2.5em;
+    }
+
+    /* At mobile width, stack all 3 cards into a single column */
+    .price-cards-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        max-width: 400px;
+    }
+    
+    /* Re-add a slight scale for the recommended card on mobile for emphasis */
+    .price-card.recommended {
+        transform: scale(1.03); 
+    }
+}
+
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+}
+/* --- UPDATED RESPONSIVENESS END --- */
+/* --- UPI Modal Styles --- */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 2000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0,0,0,0.6); /* Black w/ opacity */
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 10% auto; /* 10% from the top and centered */
+    padding: 30px;
+    border: 1px solid #888;
+    width: 80%; 
+    max-width: 600px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    position: relative;
+    animation-name: animatetop;
+    animation-duration: 0.4s;
+}
+
+/* Add animation for smooth appearance */
+@keyframes animatetop {
+    from {top: -300px; opacity: 0}
+    to {top: 10%; opacity: 1}
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #333;
+    text-decoration: none;
+}
+
+.modal-title {
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+.payment-detail {
+    background-color: var(--light-bg);
+    padding: 15px;
+    margin: 10px 0 20px 0;
+    border-left: 4px solid var(--secondary-color);
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+.payment-detail i {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+.highlight-detail {
+    color: #cc0000; /* Use a strong color for the UPI ID/Email */
+    font-weight: bold;
+    word-break: break-all; /* Ensures long addresses wrap */
+}
+
+.instruction-note {
+    font-size: 0.9em;
+    color: #555;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #fff3cd; /* Light warning/note color */
+    border: 1px solid #ffeeba;
+    border-radius: 4px;
+}
+
+/* Modal Responsiveness */
+@media (max-width: 600px) {
+    .modal-content {
+        width: 95%;
+        margin: 5% auto;
+    }
+}
